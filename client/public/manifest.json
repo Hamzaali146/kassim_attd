@@ -1,0 +1,10 @@
+{
+  "name": "Nasir Jump Attendance",
+  "short_name": "Nasir Jump",
+  "description": "GPS Geofenced & Face ID Attendance System for Nasir Jump Cotton Godown",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#065f46",
+  "orientation": "portrait"
+}

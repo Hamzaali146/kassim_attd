@@ -1,0 +1,26 @@
+{
+  "name": "nasir-jump-attendance",
+  "version": "1.0.0",
+  "description": "GPS Geofenced & Face ID Attendance System for Nasir Jump Cotton Godown",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "tunnel": "bin\\cloudflared.exe tunnel --url http://localhost:3001",
+    "test:api": "node server/test-api.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
